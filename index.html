@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html lang="he" dir="rtl">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="theme-color" content="#2f8f5b">
+<title>אי המילים</title>
+<link rel="stylesheet" href="css/math.css">
+<link rel="stylesheet" href="css/base.css">
+<link rel="stylesheet" href="css/lang.css">
+<link rel="icon" type="image/png" href="icons/favicon.png">
+<link rel="apple-touch-icon" href="icons/apple-touch-icon.png">
+</head>
+<body>
+<header id="hdr"></header>
+<main id="app" class="wrap"></main>
+<div id="banner" role="alert" hidden></div>
+<noscript>כדי לשחק צריך להפעיל JavaScript בדפדפן.</noscript>
+<script>
+// דפדפן ישן מדי (בלי ES Modules) – הודעה במקום מסך ריק. iOS 12 תומך.
+window.onerror = function (m, s, l, c) {
+  // שגיאה לא צפויה: פס קטן עם "לטעון מחדש", בלי למחוק את המסך. ההתקדמות נשמרת אחרי כל פעולה.
+  try {
+    var bar = document.getElementById('errbar');
+    if (!bar) {
+      bar = document.createElement('div'); bar.id = 'errbar'; bar.setAttribute('role', 'alert');
+      var t = document.createElement('b'); t.textContent = 'אופס, משהו השתבש. ההתקדמות נשמרה. ';
+      var r = document.createElement('button'); r.type = 'button'; r.textContent = 'לטעון מחדש';
+      r.onclick = function () { window.location.reload(); };
+      var d = document.createElement('small'); d.className = 'err-detail';
+      bar.appendChild(t); bar.appendChild(r); bar.appendChild(d);
+      document.body.appendChild(bar);
+    }
+    bar.lastChild.textContent = String(m) + ' (' + String(s || '').split('/').pop() + ' ' + l + ':' + c + ')';
+    var a = document.getElementById('app');
+    if (a && !a.firstChild) a.textContent = 'אופס, משהו לא נטען. אפשר ללחוץ על "לטעון מחדש".';
+  } catch (e) { /* לא מסתירים את השגיאה המקורית */ }
+};
+</script>
+<script type="module" src="js/app.js"></script>
+<script nomodule>document.getElementById('app').textContent = 'הדפדפן הזה ישן מדי להפעלת המשחק.';</script>
+</body>
+</html>

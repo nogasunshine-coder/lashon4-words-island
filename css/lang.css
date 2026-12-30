@@ -1,0 +1,59 @@
+/* lang.css — שיחות מאוירות, טבלאות ותיקון טעויות. כל הכללים תחת מחלקות חדשות, ולכן אינם משפיעים על איים אחרים. תואם iOS 12. */
+.talk { margin: 0 0 12px; padding: 10px 8px 8px; border-radius: var(--r-m); background: var(--soft); }
+.sc-say { position: relative; margin: 0 4px; padding: 8px 14px; background: #fff; border-radius: 16px; border: 2px solid var(--accent); font-size: 1.15rem; line-height: 1.45; text-align: center; }
+.sc-say b { color: var(--accentDark); text-decoration: underline; }
+.sc-tail { position: absolute; bottom: -9px; width: 14px; height: 14px; margin-right: -7px; background: #fff; border-right: 2px solid var(--accent); border-bottom: 2px solid var(--accent); -webkit-transform: rotate(45deg); transform: rotate(45deg); }
+.sc-line { display: flex; align-items: center; margin-bottom: 7px; }
+.sc-faces { display: flex; flex: none; margin-left: 6px; }
+.sc-faces .av-face { width: 40px; height: 40px; background: #fff; }
+.sc-faces .av-face + .av-face { margin-right: -10px; }
+.sc-say.side { flex: 1; text-align: right; font-size: 1.05rem; }
+.sc-stage { display: flex; justify-content: center; align-items: flex-start; margin-top: 8px; }
+.sc-group { text-align: center; }
+.sc-point, .sc-nopoint { display: block; height: 30px; width: 30px; margin: 0 auto 1px; }
+.sc-point { object-fit: contain; -webkit-animation: bob 1.8s ease-in-out infinite; animation: bob 1.8s ease-in-out infinite; }
+.sc-row { display: flex; justify-content: center; }
+.sc-ch { position: relative; display: block; width: 58px; height: 104px; }
+.sc-ch img { position: absolute; top: 0; left: 50%; height: 104px; width: 104px; max-width: none; margin-left: -52px; }
+.sc-tag { display: inline-block; margin-top: 3px; padding: 1px 8px; border-radius: 9px; background: var(--accentDark); color: #fff; font-size: .78rem; line-height: 1.35; }
+.sc-cap { margin: 6px 0 0; text-align: center; font-size: .85rem; color: var(--muted); }
+
+.reft { width: 100%; border-collapse: separate; border-spacing: 3px; table-layout: fixed; margin: 6px 0 12px; }
+.reft th { text-align: center; padding: 5px 1px; font-size: .82rem; line-height: 1.2; border-radius: 8px; background: var(--soft); color: var(--accentDark); }
+.reft tr:first-child th:first-child { background: none; }
+.reft td { padding: 0; height: 50px; text-align: center; vertical-align: middle; border-radius: 8px; background: #fff; font-size: .95rem; line-height: 1.25; }
+.reft td span { display: block; }
+.reft .rl0 { font-weight: 600; }
+.reft .rl1 { font-size: .85rem; color: var(--accentDark); }
+.tcell { display: block; width: 100%; min-height: 50px; padding: 2px 0; border-radius: 8px; font-size: .95rem; }
+button.tcell { border: 2px dashed var(--accent); color: var(--muted); }
+button.tcell.sel { border: 3px solid var(--sun-d); background: #fff4c7; }
+.tcell.ok { padding-top: 13px; background: #e3f6dc; }
+
+.fix-row { display: flex; flex-wrap: wrap; justify-content: center; align-items: center; margin: 0 0 14px; }
+.fix-lock { width: 100%; margin-bottom: 8px; padding: 6px 10px; text-align: center; border-radius: 12px; background: var(--soft); }
+.fix-w { margin: 4px 6px; padding: 8px 18px; min-height: 54px; font-size: 1.3rem; font-weight: 600; border-radius: 14px; background: #fff; border: 2px solid var(--line); box-shadow: 0 4px 0 var(--paper-edge); }
+.fix-w.still { box-shadow: none; line-height: 34px; }
+.fix-w.tried { opacity: .5; }
+.fix-w.bad { background: #fff4c7; border: 2px dashed var(--sun-d); text-decoration: line-through; }
+.fix-w.ok { background: #e3f6dc; border-color: var(--leaf); }
+.fix-act .opts.two .opt { min-height: 62px; }
+.ref-sheet .tb-head h2 { flex: 1; }
+.st-para .talk, .st-para .reft { margin-top: 10px; }
+@media (min-width: 700px) {
+  .sc-ch { width: 86px; height: 150px; }
+  .sc-ch img { width: 150px; height: 150px; margin-left: -75px; }
+  .reft th, .reft td, .tcell { font-size: 1.05rem; }
+}
+/* תחנה בצבע משלה (station.colors) */
+.station.tinted .sign, .station.tinted.current .sign, .station.tinted.locked .sign { background: var(--wood); color: #fff; box-shadow: 0 2px 0 var(--wood-d); font-weight: 600; }
+.station.tinted .sign .st-chk { color: #fff; }
+/* דמות לבדה על אבן התחנה הפעילה (theme.avatarOnStone) */
+.station.party.solo .party-av { left: 50%; }
+.station.finale.tinted { width: 15%; }
+.station.finale.tinted.locked .marker { -webkit-filter: none; filter: none; }
+.station.on-stone.tinted.locked .marker.stone { opacity: .9; -webkit-filter: drop-shadow(0 3px 2px rgba(80,50,15,.5)); filter: drop-shadow(0 3px 2px rgba(80,50,15,.5)); }
+.station.on-stone.tinted .marker.stone { -webkit-filter: drop-shadow(0 3px 2px rgba(80,50,15,.5)); filter: drop-shadow(0 3px 2px rgba(80,50,15,.5)); }
+/* פתיחת אי המילים */
+.theme-words { margin-bottom: -40px; }
+.theme-words .logo p { display: table; margin: 14px auto 0; }

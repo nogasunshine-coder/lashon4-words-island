@@ -1,0 +1,15 @@
+{
+  "format": 1,
+  "about": "רשימת האיים במפת העולם. world = מיקום באחוזים על איור מפת העולם (מרכז האי).",
+  "islands": [
+    {
+      "id": "words",
+      "file": "words.json",
+      "world": [
+        50,
+        46
+      ],
+      "thumb": "art/themes/words/island-thumb.png"
+    }
+  ]
+}

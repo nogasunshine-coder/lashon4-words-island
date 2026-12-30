@@ -1,0 +1,124 @@
+{
+  "format": 1,
+  "about": "ספריית ערכות עיצוב משותפת. אי מיובא בוחר ערכה לפי מזהה, ומשתמש בצבעים ובנכסים שכבר קיימים – בלי פריסה מחדש.",
+  "themes": {
+    "default": {
+      "label": "אי המילים – רחוב המילים הצבעוני",
+      "colors": {
+        "sky": "#5CC6F2",
+        "bg": "#FFF3D6",
+        "ink": "#22304A",
+        "accent": "#0E86C7",
+        "accentDark": "#0A5C94",
+        "soft": "#DDF3FF",
+        "warm": "#FFC928",
+        "card": "#FFFFFF",
+        "muted": "#4F5C75",
+        "leaf": "#1273C4",
+        "leaf-d": "#0B4F8C",
+        "sun": "#FFC928",
+        "sun-d": "#E08A00",
+        "coral": "#EE3D5E",
+        "coral-d": "#B5213F",
+        "wood": "#12A5B5",
+        "wood-d": "#0B7482",
+        "wood-l": "#FFF6DF",
+        "paper": "#FFFFFF",
+        "paper-edge": "#FFE2A6",
+        "line": "#CFE0EE",
+        "sky-2": "#D6F1FF"
+      },
+      "art": {
+        "map": "art/themes/words/map.png",
+        "thumb": "art/themes/words/island-thumb.png",
+        "title": "art/themes/words/title-bg.png",
+        "station": "art/themes/words/stepping-stone.png",
+        "dock": "art/themes/words/avatar-dock.png",
+        "pointer": "art/shared/pointer.svg"
+      },
+      "paintedTrail": true,
+      "avatarOnStone": true,
+      "dockLayout": {
+        "stage": 56,
+        "artTop": 2,
+        "artLeft": 0,
+        "artWidth": 100,
+        "front": 80,
+        "back": 49,
+        "frontW": 20,
+        "frontH": 50,
+        "backW": 17,
+        "backH": 41,
+        "xs": [
+          19,
+          27.8,
+          36.6,
+          45.4,
+          54.2,
+          63,
+          71.8,
+          80.6
+        ]
+      }
+    },
+    "words": {
+      "label": "אי המילים – רחוב המילים הצבעוני",
+      "colors": {
+        "sky": "#5CC6F2",
+        "bg": "#FFF3D6",
+        "ink": "#22304A",
+        "accent": "#0E86C7",
+        "accentDark": "#0A5C94",
+        "soft": "#DDF3FF",
+        "warm": "#FFC928",
+        "card": "#FFFFFF",
+        "muted": "#4F5C75",
+        "leaf": "#1273C4",
+        "leaf-d": "#0B4F8C",
+        "sun": "#FFC928",
+        "sun-d": "#E08A00",
+        "coral": "#EE3D5E",
+        "coral-d": "#B5213F",
+        "wood": "#12A5B5",
+        "wood-d": "#0B7482",
+        "wood-l": "#FFF6DF",
+        "paper": "#FFFFFF",
+        "paper-edge": "#FFE2A6",
+        "line": "#CFE0EE",
+        "sky-2": "#D6F1FF"
+      },
+      "art": {
+        "map": "art/themes/words/map.png",
+        "thumb": "art/themes/words/island-thumb.png",
+        "title": "art/themes/words/title-bg.png",
+        "station": "art/themes/words/stepping-stone.png",
+        "dock": "art/themes/words/avatar-dock.png",
+        "pointer": "art/shared/pointer.svg"
+      },
+      "paintedTrail": true,
+      "avatarOnStone": true,
+      "dockLayout": {
+        "stage": 56,
+        "artTop": 2,
+        "artLeft": 0,
+        "artWidth": 100,
+        "front": 80,
+        "back": 49,
+        "frontW": 20,
+        "frontH": 50,
+        "backW": 17,
+        "backH": 41,
+        "xs": [
+          19,
+          27.8,
+          36.6,
+          45.4,
+          54.2,
+          63,
+          71.8,
+          80.6
+        ]
+      }
+    }
+  }
+}
